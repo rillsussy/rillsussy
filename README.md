@@ -19,7 +19,7 @@
 
 ### 🚀 About Me
 
-- 🎓 Informatics student at **Universitas Mulia**, focusing on mobile app architecture, desktop utilities, and creative tooling.
+- 🎓 Informatics student, focusing on mobile app architecture, desktop utilities, and creative tooling.
 - 📱 Building cross-platform **Flutter** apps and practical **Android** tools — from film-grain dot-matrix cameras to no-root audio DSP fixes.
 - 🖥️ Crafting lightweight, zero-install **Windows desktop** apps with **C# / WebView2** and **HTML5 Canvas**.
 - 🌟 Published **DotsGrain** and **AsciiYart** on the **Orion Store** with standalone GitHub Releases.
